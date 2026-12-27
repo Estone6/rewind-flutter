@@ -1,0 +1,30 @@
+name: rewind
+description: "A minute a day, kept on tape."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - sounds/
+  fonts:
+    - family: Bricolage
+      fonts:
+        - asset: fonts/BricolageGrotesque_600SemiBold.ttf
+          weight: 600
+    - family: Host
+      fonts:
+        - asset: fonts/HostGrotesk_400Regular.ttf
+          weight: 400
+        - asset: fonts/HostGrotesk_500Medium.ttf
+          weight: 500
+        - asset: fonts/HostGrotesk_600SemiBold.ttf
+          weight: 600
